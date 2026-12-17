@@ -42,7 +42,7 @@ export function Footer() {
               <span className={textWordmark}>Christian Crawford</span>
             </Link>
             <p className="mt-space-3 max-w-xs text-body">
-              Based in Cincinnati. Open to remote roles, or hybrid locally.
+              Based in Lincoln. Open to remote roles, or hybrid locally.
             </p>
           </div>
 

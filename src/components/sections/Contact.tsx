@@ -23,7 +23,7 @@ export function Contact() {
         Let’s talk about what you’re building.
       </h1>
       <p className="mt-space-3 max-w-xl text-body text-on-header-muted">
-        Open to senior frontend and frontend architecture roles: remote, or hybrid in Cincinnati.
+        Open to senior frontend and frontend architecture roles: remote, or hybrid in Lincoln.
       </p>
       <ul className="mt-space-5 grid border-t border-on-header-line sm:grid-cols-2 sm:gap-x-space-5">
         <li className="border-b border-on-header-line">
@@ -60,7 +60,7 @@ export function Contact() {
             <LineIcon name="pin" />
             <span>
               <span className={`block text-on-header ${textH5}`}>Based in</span>
-              <span className="mt-1 block text-body text-on-header-muted">Cincinnati, Ohio</span>
+              <span className="mt-1 block text-body text-on-header-muted">Lincoln, Nebraska</span>
             </span>
           </div>
         </li>
