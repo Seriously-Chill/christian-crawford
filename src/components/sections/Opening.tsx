@@ -24,7 +24,7 @@ export function Opening() {
       innerClassName="relative grid gap-space-4 pt-space-4 md:min-h-[calc(100dvh-64px)] md:grid-cols-[1fr_1fr] md:grid-rows-[auto_auto_1fr] md:content-center md:gap-x-space-6 md:gap-y-space-5 md:pt-space-5"
     >
       <div className="md:col-span-2">
-        <p className="mb-space-2 text-label text-on-header-muted">Christian Crawford · Cincinnati</p>
+        <p className="mb-space-2 text-label text-on-header-muted">Christian Crawford · Lincoln</p>
         <h1 className={`max-w-[20em] text-on-header ${textDisplay}`}>
           I came to software through design.{" "}
           <span className="text-on-header-muted">I still care how it feels to use.</span>
@@ -48,7 +48,7 @@ export function Opening() {
       <div className="md:col-start-1 md:row-start-3">
         <p className="max-w-xl text-body text-on-header-muted">
           <span className="text-on-header">These days:</span> leading frontend architecture at
-          HealthWarehouse, and open to senior frontend and architecture roles in Cincinnati or remote.
+          HealthWarehouse, and open to senior frontend and architecture roles in Lincoln or remote.
         </p>
         <a
           href={RESUME_PDF}
